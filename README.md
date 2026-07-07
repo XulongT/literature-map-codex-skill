@@ -55,7 +55,3 @@ The output is written under `related_work/` in the project root. Replace the sam
 - Zotero matching is local and read-only by default through `http://127.0.0.1:23119`.
 - It does not import PDFs or records into Zotero unless the user explicitly asks for a Zotero library write.
 - Generated project data such as PDFs, notes, records, and reports live in the target project's `related_work/` folder and should not be committed accidentally.
-
-## License
-
-No license is included in this prepared copy. Add the license you want before publishing the repository publicly.
