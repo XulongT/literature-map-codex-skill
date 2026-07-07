@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Map"
+  short_description: "Download papers and build Zotero-linked maps"
+  default_prompt: "Use $literature-map to ingest a GPT Pro literature list, download open-access PDFs into related_work, match them to Zotero, and build the Zotero-linked related-work HTML map."
